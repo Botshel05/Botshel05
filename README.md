@@ -31,6 +31,7 @@ A business analysis of about 100,000 orders from a Brazilian online marketplace,
 ### [CodeCare Healthcare Platform](https://www.drtkhumalo.co.za)
 A team-built website and practice management system for a family medical practice in Springs, South Africa. Patients can book online and manage their accounts, while staff handle scheduling, patient files, billing and stock.
 - I contributed early versions of the staff portal, practice settings and stock features
+- drtjkhumalo.co.za 
 
 `PHP` `MySQL` `JavaScript` `HTML` `CSS` `Python`
 
